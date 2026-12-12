@@ -1,0 +1,64 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Hero section */
+.hero-section {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 110px 20px;
+}
+
+/* Section headings */
+.section-title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 35px;
+    color: #172554;
+}
+
+/* Skill cards */
+.skill-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+/* Card hover effect */
+.skill-card:hover {
+    transform: translateY(-7px);
+}
+
+/* Project cards */
+.project-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Project images */
+.project-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    letter-spacing: 0.5px;
+}
+
+/* Mobile screen adjustment */
+@media (max-width: 576px) {
+
+    .hero-section {
+        padding: 75px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+}

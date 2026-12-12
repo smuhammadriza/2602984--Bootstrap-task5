@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Developer Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="my.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                       data-bs-toggle="dropdown">
+                        More
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#education">Education</a></li>
+                        <li><a class="dropdown-item" href="#contact">Contact</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section id="home" class="hero-section text-center">
+
+    <div class="container">
+
+        <h1 class="display-4 fw-bold">
+            Hello, I'm a Future Developer
+        </h1>
+
+        <p class="lead mt-3">
+            A Computer Science student exploring programming,
+            technology and creative problem-solving.
+        </p>
+
+        <a href="#projects" class="btn btn-primary btn-lg mt-3">
+            Explore My Work
+        </a>
+
+        <button class="btn btn-outline-light btn-lg mt-3"
+                data-bs-toggle="modal"
+                data-bs-target="#profileModal">
+            View Profile
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about" class="py-5">
+
+    <div class="container">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-8 mx-auto text-center">
+
+                <p>
+                    I am a Computer Science student interested in
+                    programming, artificial intelligence and modern
+                    technologies. My goal is to develop practical skills,
+                    work on meaningful projects and become a skilled
+                    technology professional.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS SECTION ================= -->
+
+<section id="skills" class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card skill-card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">HTML</h5>
+                        <p class="card-text">
+                            Creating the structure of web pages.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card skill-card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">CSS</h5>
+                        <p class="card-text">
+                            Designing attractive and responsive websites.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card skill-card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">C++</h5>
+                        <p class="card-text">
+                            Learning programming logic and problem-solving.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card skill-card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Bootstrap</h5>
+                        <p class="card-text">
+                            Building responsive websites using components.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card skill-card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Python</h5>
+                        <p class="card-text">
+                            Exploring Python programming fundamentals.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card skill-card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Communication</h5>
+                        <p class="card-text">
+                            Developing teamwork and communication skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section id="projects" class="py-5">
+
+    <div class="container">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card project-card h-100">
+
+                    <img src="https://picsum.photos/500/300?random=11"
+                         class="card-img-top" alt="Website project">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Personal Website</h5>
+
+                        <p class="card-text">
+                            A simple responsive website built using HTML,
+                            CSS and Bootstrap.
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Learn More
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card project-card h-100">
+
+                    <img src="https://picsum.photos/500/300?random=12"
+                         class="card-img-top" alt="Programming project">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">C++ Programs</h5>
+
+                        <p class="card-text">
+                            Beginner programming exercises involving
+                            loops, conditions and functions.
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Learn More
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card project-card h-100">
+
+                    <img src="https://picsum.photos/500/300?random=13"
+                         class="card-img-top" alt="Learning project">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Learning Journey</h5>
+
+                        <p class="card-text">
+                            Exploring computer science, technology
+                            and new learning opportunities.
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Learn More
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EDUCATION TABLE ================= -->
+
+<section id="education" class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped text-center">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Level</th>
+                        <th>Field</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Matric</td>
+                        <td>Science</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>Intermediate</td>
+                        <td>Computer Science</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>University</td>
+                        <td>BS Computer Science</td>
+                        <td>In Progress</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ACCORDION ================= -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <h2 class="section-title">Frequently Asked Questions</h2>
+
+        <div class="accordion" id="faqAccordion">
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+                    <button class="accordion-button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#answer1">
+                        What is my field of study?
+                    </button>
+                </h2>
+
+                <div id="answer1"
+                     class="accordion-collapse collapse show"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        I am studying BS Computer Science.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#answer2">
+                        What are my interests?
+                    </button>
+                </h2>
+
+                <div id="answer2"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Programming, artificial intelligence and technology.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#answer3">
+                        What is my future goal?
+                    </button>
+                </h2>
+
+                <div id="answer3"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        To become a skilled professional in the technology field.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT FORM ================= -->
+
+<section id="contact" class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-7">
+
+                <div class="card shadow">
+
+                    <div class="card-body p-4">
+
+                        <form class="needs-validation" novalidate>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">Your Name</label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       placeholder="Enter your name"
+                                       required>
+
+                                <div class="invalid-feedback">
+                                    Please enter your name.
+                                </div>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">Email Address</label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       placeholder="Enter your email"
+                                       required>
+
+                                <div class="invalid-feedback">
+                                    Please enter a valid email.
+                                </div>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">Message</label>
+
+                                <textarea class="form-control"
+                                          rows="4"
+                                          placeholder="Write your message"
+                                          required></textarea>
+
+                                <div class="invalid-feedback">
+                                    Please write a message.
+                                </div>
+
+                            </div>
+
+
+                            <button type="submit" class="btn btn-success w-100">
+                                Send Message
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-dark text-white text-center py-4">
+
+    <div class="container">
+
+        <p class="mb-1">
+            © 2026 My Developer Portfolio
+        </p>
+
+        <p class="mb-0">
+            Designed with HTML, CSS and Bootstrap 5
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= PROFILE MODAL ================= -->
+
+<div class="modal fade" id="profileModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">My Profile</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <h5>Computer Science Student</h5>
+
+                <p>
+                    I am learning programming, web development
+                    and modern technologies.
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= TOOLTIP ================= -->
+
+<div class="text-center py-3">
+
+    <button class="btn btn-info"
+            data-bs-toggle="tooltip"
+            data-bs-placement="top"
+            title="Thank you for visiting my portfolio!">
+
+        Hover Over Me
+
+    </button>
+
+</div>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- JavaScript: Form Validation and Tooltip -->
+
+<script>
+
+    // Form validation
+
+    (() => {
+
+        'use strict';
+
+        const forms = document.querySelectorAll('.needs-validation');
+
+        Array.from(forms).forEach(form => {
+
+            form.addEventListener('submit', event => {
+
+                if (!form.checkValidity()) {
+
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                } else {
+
+                    event.preventDefault();
+                    alert("Your form has been submitted successfully!");
+
+                }
+
+                form.classList.add('was-validated');
+
+            }, false);
+
+        });
+
+    })();
+
+
+    // Tooltip initialization
+
+    const tooltipList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+
+    [...tooltipList].map(element => {
+        return new bootstrap.Tooltip(element);
+    });
+
+</script>
+
+</body>
+</html>
